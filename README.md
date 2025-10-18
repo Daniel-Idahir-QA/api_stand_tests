@@ -1,0 +1,1 @@
+Bueno este es mi primer proyecto,de hecho fue una prueba para entender como se subre los poryectos o repositorios a GitHub utilizando los comandos git add, git push y git commit asi que se supone que esto que escriba se va a ver actualizado en el repositorio remoto de GitHub.

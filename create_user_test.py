@@ -37,7 +37,7 @@ def test_create_user_2_letter_in_first_name_get_success_response():
 def test_create_user_15_letter_in_first_name_get_success_response():
     positive_assert("Aaaaaaaaaaaaaaa")
 
-def test_create_user_1_letter_in_first_name_get_error_response():
+def test_create_user_1_letter_in_first_name_get_error_response():a
     negative_assert_symbol("A")
 
 def test_create_user_16_letter_in_first_name_get_error_response():
